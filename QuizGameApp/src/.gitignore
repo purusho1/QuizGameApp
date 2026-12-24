@@ -1,0 +1,17 @@
+
+# Environment variables
+.env
+.env.*
+
+# Local database configuration
+db-config.properties
+
+# Java compiled files
+*.class
+
+# Build folders
+build/
+target/
+
+# Log files
+*.log
